@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="kinanbisa(17).exe" version="1.0.0.6" publicKeyToken="4f2581f2d77c8501" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="kinanbisa(17)" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="kinanbisa(17).exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="EntityFramework.dll" size="5225168">
+      <assemblyIdentity name="EntityFramework" version="6.0.0.0" publicKeyToken="B77A5C561934E089" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>nCD7KthqdgsMauvZMByQCYkdAq4UcgqTkmwLU1uK0Js=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="EntityFramework.SqlServer.dll" size="622288">
+      <assemblyIdentity name="EntityFramework.SqlServer" version="6.0.0.0" publicKeyToken="B77A5C561934E089" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>4OEmw7inupUB0D+Z1Upcu9F0vOy2FwCYq0zBIZ8n+TM=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="kinanbisa(17).exe" size="31704">
+      <assemblyIdentity name="kinanbisa(17)" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>L/SMfrZD6rZ6PlsVKe3ufTciK9r0eQXjFxFS4uXP0bA=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="kinanbisa(17).exe.config" size="1335">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/MSVm0Zwtp1/Xa6y7xcVf4l3/fJgTkuDv7zkAhmU9hc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Model1.Context.tt" size="22930">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>iH6jRm/ArXOO/wVogKb8ZOaRJ6DvCC6vOswudwQkDnQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Model1.tt" size="25275">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>CabSpKm6yYNT6twBZzKHKM3v3aBYMgNzK0uSDYpHoWw=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=KINANDARU-PC\Lenovo" issuerKeyHash="4d237f0153ef72688ea055f75f8db08ecc072a1a" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>jWueINOmPk0RacMzqGyxlJ9BMHzyCYvXHt65iyc+76o=</DigestValue></Reference></SignedInfo><SignatureValue>BQb3f23rJeVx3fJfwnUDh4uzDpobIgP5d9Fx6R5TacBUuFgwSwp8vdbVYqCXwtfBLT7yRKoS/1/2MjDnS6qCdlW4w2PHxuNHR6Rmgj5kcTbVwBUXoQAeXe4tknZB78uoPiPSeCg1djo+pWU3mSKLNh+PqrTvTzIaWvYR0t9Kyus=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>of1Haw7oQe9XGmu+OMp5Oj/DQtWVOTQrR8xZq63g2iRt5+xv830DSBtyKwYGfFB1TFJraSBfX7SLBurDKBnNAlo767bksEpIX7RdgYzbEjW24TN72sDm1U4KS/NUyxpa8RhPlwb32ukuFByL2ikRsQmmMB9FF6zAfnyTnYlyl1E=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="aaef3e278bb9de1ed78b09f27c30419f94b16ca833c369114d3ea6d3209e6b8d" Description="" Url=""><as:assemblyIdentity name="kinanbisa(17).exe" version="1.0.0.6" publicKeyToken="4f2581f2d77c8501" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=KINANDARU-PC\Lenovo</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>/8PTYeohr4G14Bo8Ts7Dx/x9u3z3vryt6HiWo5C6JCk=</DigestValue></Reference></SignedInfo><SignatureValue>YH0B+F9+KF7XymHbv2STvYZIYXnm4t75eJ8X74FTK9Qlfz96n39p5BN+By0YB/47lSRvVlez7GIArPZYw7XY77PdnOk8vdulr5uCvXLvwkaK1wkK3hLokLAaZqAH6tgTrDVwdhqDRurFmIWwmjfJLYIiCC3d/fumjIhTXEG9Mgg=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>of1Haw7oQe9XGmu+OMp5Oj/DQtWVOTQrR8xZq63g2iRt5+xv830DSBtyKwYGfFB1TFJraSBfX7SLBurDKBnNAlo767bksEpIX7RdgYzbEjW24TN72sDm1U4KS/NUyxpa8RhPlwb32ukuFByL2ikRsQmmMB9FF6zAfnyTnYlyl1E=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB5TCCAU6gAwIBAgIQQElR2FgdBpJHTgyfVL5b/zANBgkqhkiG9w0BAQsFADAxMS8wLQYDVQQDHiYASwBJAE4AQQBOAEQAQQBSAFUALQBQAEMAXABMAGUAbgBvAHYAbzAeFw0yNDExMjkxNjAwNDJaFw0yNTExMjkyMjAwNDJaMDExLzAtBgNVBAMeJgBLAEkATgBBAE4ARABBAFIAVQAtAFAAQwBcAEwAZQBuAG8AdgBvMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCh/UdrDuhB71caa744ynk6P8NC1ZU5NCtHzFmrreDaJG3n7G/zfQNIG3IrBgZ8UHVMUmtpIF9ftIsG6sMoGc0CWjvrtuSwSkhftF2BjNsSNbbhM3vawObVTgpL81TLGlrxGE+XBvfa6S4UHIvaKRGxCaYwH0UXrMB+fJOdiXKXUQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBAIKQQM9hCHkBFgG4zjDFsbWbSHHkRdJQ181/tks9eUa+iw6w0kJfJdWgOUpxJsdyLGdLHu1BXSvgAz2JhU07w//nmylbA7u5QaF5fDx/aS5AY3/O2bVUZhAFvepgiLjgWbA+8WmLjTTRl/T3qqunPDBUPIf4cErmUpdhT9Hvi7eT</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
